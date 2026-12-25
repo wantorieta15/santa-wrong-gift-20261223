@@ -5,10 +5,12 @@ The line is built for a pairwise comedy judge. It opens in Santa's own
 flustered voice ("Ho ho—oh no"), names the child, and admits the exact
 wrong gift in the first half, so there is never any doubt this is Santa
 excusing a misdelivery. The second half flips to the other side of the
-swap: Timmy's teddy is at Grandpa's house doing the chainsaw's job,
-clearing the driveway. The last four words, "like it pays rent there",
-turn a cute image into the punchline -- the teddy is not lost, it has
-moved in and taken over the chores.
+swap: Timmy's teddy is at Grandpa's house already doing the chainsaw's
+job, clearing the driveway ("already" sells the absurd speed, and
+"driveway" needs no "outside"). Calling the teddy "he" personifies
+him, so the last five words, "like he pays rent there", turn a cute
+image into the punchline -- the teddy is not lost, he has moved in
+like a tenant and taken over the chores.
 
 The program is deterministic, standard library only. It validates the
 fixed line, writes it directly to entry.txt in the output directory
@@ -25,7 +27,7 @@ from pathlib import Path
 
 ENTRY_TEXT = (
     "Ho ho\u2014oh no, Timmy: that chainsaw was Grandpa's, and your "
-    "teddy is outside clearing his driveway like it pays rent there."
+    "teddy's already clearing his driveway like he pays rent there."
 )
 MAX_CHARACTERS = 200
 OUTPUT_FILENAME = "entry.txt"
